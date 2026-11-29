@@ -28,6 +28,8 @@ Applicable à tous les utilisateurs dont la caméra n'est pas accessible dans Mi
 * Sous la section **Caméra**, sélectionner la webcam dans le menu déroulant (ex. *Integrated Camera*).
 * Vérifier que l'aperçu vidéo apparaît correctement.
 <img width="314" height="135" alt="image" src="https://github.com/user-attachments/assets/c319cb74-c636-434d-821c-3e80457fd4c6" />
+
 <img width="385" height="527" alt="image" src="https://github.com/user-attachments/assets/e365385c-bd15-4600-ac46-0efdec7be12e" />
+
 <img width="967" height="761" alt="image" src="https://github.com/user-attachments/assets/9a98a353-20e8-4b6a-bbfb-ecc1250b009c" />
 
