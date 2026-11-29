@@ -14,15 +14,15 @@ Utiliser l’outil de support quand une assistance à distance d’un technicien
 
 Installation et connection : 
 
-    Visiter le site officiel de Chrome Remote Desktop par un recherche Internet 
+*     Visiter le site officiel de Chrome Remote Desktop par un recherche Internet 
 
- 
+*  ![alt](file:///C:/Users/shawn/Downloads/recherche.png)
 
-    Cliquer sur soi “Accéder à mon ordinateur” ou “Partager mon écran” 
+*     Cliquer sur soi “Accéder à mon ordinateur” ou “Partager mon écran” 
 
- 
+*  
 
-    Connecter sur votre compte Google 
+*     Connecter sur votre compte Google 
 
 *     Appuyer sur l'icône de télécharger dans la petite section “Configurer l’accès à distance 
 
