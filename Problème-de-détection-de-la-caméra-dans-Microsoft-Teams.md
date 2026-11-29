@@ -20,7 +20,7 @@ Applicable à tous les utilisateurs dont la caméra n'est pas accessible dans Mi
 ### 2. Tester la caméra avec l'application native Windows
 - Ouvrir le menu **Démarrer**, rechercher **Caméra** et lancer l'application.
 - Confirmer que le retour vidéo de la webcam s'affiche correctement à l'écran.
-<img width="1189" height="921" alt="image" src="https://github.com/user-attachments/assets/049661d1-dc0d-47d2-968c-a9fe93a22c21" />
+<img width="1197" height="925" alt="image" src="https://github.com/user-attachments/assets/c58e410c-b476-4e57-8b2d-fd578439f9f9" />
 
 ### 3. Sélectionner la caméra dans Microsoft Teams
 - Ouvrir **Microsoft Teams** et cliquer sur les trois points (**`...`**) en haut à droite > **Paramètres**.
@@ -31,4 +31,4 @@ Applicable à tous les utilisateurs dont la caméra n'est pas accessible dans Mi
 
 <img width="385" height="527" alt="image" src="https://github.com/user-attachments/assets/e365385c-bd15-4600-ac46-0efdec7be12e" />
 
-<img width="967" height="761" alt="image" src="https://github.com/user-attachments/assets/9a98a353-20e8-4b6a-bbfb-ecc1250b009c" />
+<img width="999" height="767" alt="image" src="https://github.com/user-attachments/assets/64e66dd9-fade-4e9b-899b-4f76e4878adc" />
