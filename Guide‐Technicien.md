@@ -7,5 +7,5 @@ Cette procédure explique comment le personnel technique du Collège BIPBIP doit
 Destiné exlusivement aux techniciens du support informatique.
 
 ## Étapes
-1. Configuration
+### 1. Configuration
 * Se connecter sur un navigateur avec le compte gmail fourni par l'administration
