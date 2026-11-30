@@ -8,7 +8,7 @@
 Cette procédure démontre comment sortir du son dans un ordinateur et dans un laptop.  Ce problème se produit si l'ordinateur indique qu'aucun périphérique audio est disponible et que le l'icône de volume affiche un X dans un rond. 
 
 ## Portée
-Appliquable aux clients avec le système d'exploitation Windows.
+Applicable aux clients avec le système d'exploitation Windows et que le son ne fonctionne pas.
 
 ## Étapes
 ### 1. Vérification des périphériques
