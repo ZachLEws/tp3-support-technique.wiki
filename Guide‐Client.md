@@ -44,7 +44,12 @@ Connecter à vos autres appareils :
 * Installer Chrome Remote Desktop à un autre appareil 
   * Utiliser les mêmes étapes d’installation 
 * Appuyer sur un des appareils en ligne qui est dans la section “Appareils distants” 
+<img width="1445" height="321" alt="online" src="https://github.com/user-attachments/assets/815e4f9a-c613-496e-adc7-e502b63a5a7a" />
+
 * Entrer le code configuré pour cet appareil.
+<img width="547" height="498" alt="sasir_code" src="https://github.com/user-attachments/assets/9e6e3483-67b9-4a1b-a8db-860f4ca7b327" />
+
+* La connexion entre les deux appareils est établis
 
 
 Partage d’écran pour assistance d’un technicien : 
@@ -57,7 +62,10 @@ Partage d’écran pour assistance d’un technicien :
 * Un code à douze chiffres apparaît.  Informez au technicien le code pour connecté à l'appareil
 <img width="1090" height="354" alt="code_technicien" src="https://github.com/user-attachments/assets/1aa7e612-9b0d-49a4-b9d5-3e9db883d5b8" />
 
-* Un message apparaît qui demande la confirmation de connexion à distance.  Appuyer sur "Oui"
+* Un message apparaît qui demande la confirmation de connexion à distance.  Appuyer sur "Partage"/Share
+<img width="448" height="260" alt="share_confirm" src="https://github.com/user-attachments/assets/3124f667-7c0c-47f4-b5f4-2530e23b04ec" />
+
+
 * Le technicien est connecté à votre appareil et peut le contrôler.
  
 
