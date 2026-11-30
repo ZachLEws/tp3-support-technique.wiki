@@ -18,7 +18,7 @@ Installation et connection :
 <img width="1071" height="310" alt="recherche" src="https://github.com/user-attachments/assets/cfa92d3a-3a21-441f-88f1-1d7da907ea28" />
 
 * Cliquer sur soi “Accéder à mon ordinateur” ou “Partager mon écran” 
-<img width="2294" height="824" alt="accès" src="https://github.com/user-attachments/assets/c04c700c-5cde-4721-aef0-2874482f123e" />
+<img width="3000" height="824" alt="accès" src="https://github.com/user-attachments/assets/c04c700c-5cde-4721-aef0-2874482f123e" />
 
 * Connecter sur votre compte Google
 * Appuyer sur l'icône de télécharger dans la petite section “Configurer l’accès à distance"
