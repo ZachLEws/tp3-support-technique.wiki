@@ -49,10 +49,15 @@ Connecter à vos autres appareils :
 
 Partage d’écran pour assistance d’un technicien : 
 * Aller à l'onglet "Assistance à distance"
+<img width="238" height="228" alt="assistance" src="https://github.com/user-attachments/assets/aa4ab908-823a-4fef-bfb4-87780c80082b" />
+
 * À la section "Cet appareil", appuyer sur générer un code.
+<img width="1057" height="375" alt="générer" src="https://github.com/user-attachments/assets/dc155b3e-860c-43a2-9fe8-65f87a94412d" />
+
 * Un code à douze chiffres apparaît.  Informez au technicien le code pour connecté à l'appareil
+<img width="1090" height="354" alt="code_technicien" src="https://github.com/user-attachments/assets/1aa7e612-9b0d-49a4-b9d5-3e9db883d5b8" />
+
 * Un message apparaît qui demande la confirmation de connexion à distance.  Appuyer sur "Oui"
 * Le technicien est connecté à votre appareil et peut le contrôler.
  
 
-Informations bonis 
