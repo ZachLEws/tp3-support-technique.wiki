@@ -2,17 +2,17 @@
 
 ## Comment installer, connecter et utiliser l’outil de support à distance
 
-### Objectif 
+## Objectif 
 
 Ce document explique les étapes pour installer et connecter à l’outil de support à distance Chrome Remote Desktop et comment l’utiliser, permettant une connexion entre deux différents appareils et un partage d’écran avec un technicien. 
 
-### Portée 
+## Portée 
 
 Utiliser l’outil de support quand une assistance à distance d’un technicien est requise ou quand contrôler vos propres ordinateurs ou appareils mobile à distance.  Ces portées sont applicables pour les clients qui ont un compte Google. 
 
-### Étapes 
+## Étapes 
 
-Installation et connection : 
+### Installation et connection : 
 
 * Visiter le site officiel de Chrome Remote Desktop par un recherche Internet 
 <img width="1071" height="310" alt="recherche" src="https://github.com/user-attachments/assets/cfa92d3a-3a21-441f-88f1-1d7da907ea28" />
@@ -39,7 +39,9 @@ Installation et connection :
 <img width="1152" height="360" alt="appareil_connecte" src="https://github.com/user-attachments/assets/a42040af-a844-4f14-8b70-f81887a491a4" />
 
 
-Connecter à vos autres appareils : 
+***
+
+### Connecter à vos autres appareils : 
 
 * Installer Chrome Remote Desktop à un autre appareil 
   * Utiliser les mêmes étapes d’installation 
@@ -49,10 +51,17 @@ Connecter à vos autres appareils :
 * Entrer le code configuré pour cet appareil.
 <img width="547" height="498" alt="sasir_code" src="https://github.com/user-attachments/assets/9e6e3483-67b9-4a1b-a8db-860f4ca7b327" />
 
-* La connexion entre les deux appareils est établie
+* La connexion entre les deux appareils est établie.  Vous avez le contrôle total de votre autre appareil.
+* Au droite de l'écran, une flèche se situe.  En appuyant sur la flèche, elle ouvre la configuration du partage d'écran (déconnecter, plein écran, redimensionner la fenêtre, performance vidéo, paramètres de saisie des touches claviers)
+* La dernière section, **Transfert des données**, a trois fonctions.
+  * **Importer le fichier** permets d'envoyer des fichiers à l'appareil distant.
+  * **Télécharger le fichier** permets de télécharger les fichiers de l'appareil distant à l'appareil maître.
+  * **Synchroniser le presse-papiers** permets de faire du copie-coller des textes entre les deux appareils
+
+***
 
 
-Partage d’écran pour assistance d’un technicien : 
+### Partage d’écran pour assistance d’un technicien : 
 * Aller à l'onglet **Assistance à distance**
 <img width="238" height="228" alt="assistance" src="https://github.com/user-attachments/assets/aa4ab908-823a-4fef-bfb4-87780c80082b" />
 
@@ -64,7 +73,6 @@ Partage d’écran pour assistance d’un technicien :
 
 * Un message apparaît qui demande la confirmation de connexion à distance.  Appuyer sur **Partage**/**Share**
 <img width="448" height="260" alt="share_confirm" src="https://github.com/user-attachments/assets/3124f667-7c0c-47f4-b5f4-2530e23b04ec" />
-
 
 * Le technicien est connecté à votre appareil et peut le contrôler.
  
